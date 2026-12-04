@@ -1,0 +1,13 @@
+file '/mnt/data/forradarna-nytt/preview_frames/00.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/01.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/02.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/03.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/04.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/05.png'
+duration 3.2
+file '/mnt/data/forradarna-nytt/preview_frames/05.png'
