@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35919609/README.md)
 # Förrädarna – Spelet
 
 ## Start lokalt
@@ -29,3 +28,7 @@ Tider kan fortfarande ställas in. Om manuell spelledning stängs av används de
 
 ## Spel och lagring
 Roller delas ut privat när spelet startas. Uppdragen väljs slumpmässigt ur uppdragsbanken. Spelarnas bilder och spelstatus lagras i serverns minne medan processen kör; en omstart av servern nollställer rum och deltagare. Permanent lagring ingår inte i denna version.
+
+
+## Samlad slutversion
+Den här ZIP-filen innehåller hela projektet med samlade förbättringar: manuell spelledning, spelarporträtt runt röstbordet, låsta röster och mordval (servern avvisar ändringar efter låsning), privata roller som kan visas och döljas, dramatiska avslöjanden, sköldskydd och final när tre spelare återstår.
