@@ -91,3 +91,26 @@
 @keyframes tvRevealIn{0%{opacity:0;transform:translateY(45px) scale(.92);filter:blur(12px)}65%{opacity:1;filter:blur(0)}100%{transform:translateY(0) scale(1)}}
 @media(max-width:700px){.broadcast-screen{padding:12px}.broadcast-top{letter-spacing:.18em}.broadcast-top small{display:none}.broadcast-main{padding:30px 0}.tvnotice{font-size:clamp(22px,7vw,38px)}.tv-roundtable{width:95vw;aspect-ratio:1.12;margin:15px auto 25px}.tv-seat{width:60px;font-size:9px}.tv-seat img,.tv-seat>b{width:44px;height:44px}.tv-table-core{width:34%;height:38%}.tv-roundtable:before{inset:5%}.tv-roundtable:after{inset:11%}.broadcast-footer{margin-top:12px}.tv-reveal{padding:24px 12px}.tv-reveal-photo-wrap{height:200px;width:160px}}
 @media(prefers-reduced-motion:reduce){.tv-reveal{animation:none}}
+
+
+/* Låsta val och dramatiskt eskort-/mordavslöjande */
+.vote-seat.selected-seat{filter:brightness(1.35);transform:translate(-50%,-50%) scale(1.12);z-index:5}
+.vote-seat.selected-seat img{border-color:#fff0a8;box-shadow:0 0 0 5px #d5ad61,0 0 35px #f4d47b}
+button:disabled{opacity:.35;cursor:not-allowed;filter:grayscale(.7)}
+.lock-status{color:#f3d99d!important;font-weight:700;letter-spacing:.08em}
+.murder-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:18px auto;max-width:760px}
+.murder-choice{display:flex;flex-direction:column;align-items:center;gap:8px;min-height:120px;background:#11151a!important;color:#f7e8c5!important;border:1px solid #806638!important}
+.murder-choice img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #cba45e}
+.murder-choice.selected{border:2px solid #fff0a8!important;box-shadow:0 0 28px #e6bd64!important;background:#302719!important}
+.hooded-escort{display:flex;align-items:center;justify-content:center;gap:15px;margin:24px auto 8px;color:#d7b66f;font:600 10px Cinzel;letter-spacing:.18em}
+.hooded-escort span{display:block;width:48px;height:62px;background:radial-gradient(ellipse at 50% 35%,#111 0 28%,transparent 30%),linear-gradient(150deg,#25282d,#030405 65%);clip-path:polygon(50% 0,82% 13%,100% 100%,0 100%,18% 13%);filter:drop-shadow(0 0 12px #000);position:relative}
+.hooded-escort span:after{content:"";position:absolute;left:15px;top:20px;width:18px;height:25px;background:#020304;border-radius:50%}
+.shield-reveal{border-color:#8eb8d9;background:radial-gradient(ellipse at 50% 10%,#1d3448,#080b11 72%)}
+
+/* Privat rollkort: dolt som standard och visas endast på spelarens egen mobil. */
+.role-private-panel{margin:16px 0;padding:18px;border:1px solid rgba(201,165,92,.42);border-radius:18px;background:linear-gradient(145deg,rgba(28,25,23,.98),rgba(9,10,13,.98));text-align:center;box-shadow:0 12px 35px rgba(0,0,0,.28)}
+.role-private-heading{font-size:.72rem;letter-spacing:.22em;color:#c9a55c;font-weight:800}
+.role-private-panel p{color:#d5d0c7;margin:12px 0}
+.role-private-value{font-size:clamp(1.7rem,7vw,2.5rem);font-weight:950;letter-spacing:.12em;color:#e8dfc9;margin:14px 0;text-shadow:0 0 22px rgba(201,165,92,.24)}
+.role-private-value.traitor{color:#d34b4b;text-shadow:0 0 22px rgba(211,75,75,.35)}
+.role-private-panel button{width:100%;margin-top:8px}
