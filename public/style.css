@@ -44,3 +44,30 @@
 @keyframes revealSweep{0%,30%{transform:translateX(-28%) rotate(-8deg);opacity:0}48%{opacity:1}72%,100%{transform:translateX(28%) rotate(-8deg);opacity:0}}
 @media(max-width:620px){.role-reveal{min-height:0;padding:28px 18px 30px;margin:16px 0}.role-portrait-frame{height:250px;width:min(220px,66vw);margin:20px auto 14px}.role-title{font-size:clamp(30px,9vw,44px)}.reveal-card{min-height:0;padding:28px 16px 30px;margin:16px 0}.reveal-photo{height:280px;width:min(245px,70vw);margin:24px auto 18px}.reveal-stamp{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.role-portrait-frame,.portrait-glint,.reveal-card:after,.reveal-photo{animation:none}}
+
+/* Cinematic round-table voting scene */
+.roundtable-wrap{margin:28px auto 24px;max-width:760px;padding:20px 14px 14px;border:1px solid #b88d48aa;background:radial-gradient(ellipse at 50% 48%,#1c2026 0,#0a0c10 70%);box-shadow:0 18px 55px #000b,inset 0 0 35px #d6a64c12;overflow:hidden}
+.roundtable-heading{display:flex;align-items:center;justify-content:center;gap:14px;color:#e8c77f;font:600 13px Cinzel;letter-spacing:.28em}
+.roundtable-heading span{height:1px;width:50px;background:linear-gradient(90deg,transparent,#b88d48)}
+.roundtable-heading span:last-child{transform:rotate(180deg)}
+.roundtable{position:relative;width:min(100%,620px);aspect-ratio:1.35;margin:12px auto 0;border-radius:50%;background:radial-gradient(ellipse at center,#241b12 0,#100d0b 48%,#070809 72%);border:2px solid #c69a4c;box-shadow:0 0 0 7px #c69a4c12,0 0 32px #c18b3b44,inset 0 0 38px #000;isolation:isolate}
+.roundtable:before{content:"";position:absolute;inset:7%;border:1px solid #e6c47b66;border-radius:50%;box-shadow:inset 0 0 30px #d8aa5222}
+.roundtable:after{content:"";position:absolute;inset:14%;border:1px dashed #c49a4a55;border-radius:50%;pointer-events:none}
+.table-glow{position:absolute;inset:20%;border-radius:50%;background:radial-gradient(ellipse,#d1a14a22,transparent 70%);filter:blur(8px)}
+.table-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:35%;height:44%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse,#21180e,#090a0c 72%);border:1px solid #b88d4866;box-shadow:0 0 25px #000}
+.table-center-kicker{font:600 clamp(7px,1.4vw,11px) Cinzel;letter-spacing:.18em;color:#d9b66d}
+.table-center strong{font:700 clamp(25px,5vw,44px) Cinzel;color:#f5dfad;line-height:1.1}
+.table-center small{font-size:clamp(6px,1vw,9px);letter-spacing:.18em;color:#a89b84}
+.table-seat{position:absolute;z-index:2;transform:translate(-50%,-50%);width:clamp(66px,12vw,92px);min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:4px 3px 6px;background:transparent;border:0;color:#f5e8cb;text-align:center;box-shadow:none;margin:0;font:inherit}
+.table-seat img{display:block;width:clamp(48px,8vw,66px);height:clamp(48px,8vw,66px);object-fit:cover;border-radius:50%;border:2px solid #d5ad61;box-shadow:0 0 0 3px #090a0c,0 0 18px #d5a84b55}
+.seat-placeholder{width:clamp(48px,8vw,66px);height:clamp(48px,8vw,66px);display:grid;place-items:center;border-radius:50%;border:2px solid #b58b45;background:#191714;color:#e5c57d;font:22px Cinzel}
+.seat-name{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:clamp(9px,1.6vw,12px);font-weight:600;text-shadow:0 2px 5px #000}
+.seat-out{font-size:8px;letter-spacing:.16em;color:#ff7777}
+.table-seat.is-out img{filter:grayscale(1) brightness(.55);border-color:#6b5555}
+.table-seat.is-out:after{content:"";position:absolute;top:3px;width:clamp(48px,8vw,66px);height:clamp(48px,8vw,66px);border-radius:50%;background:linear-gradient(135deg,transparent 46%,#c33 48%,#c33 52%,transparent 54%);pointer-events:none}
+.table-seat.vote-seat{cursor:pointer;transition:transform .18s ease,filter .18s ease;padding:4px 3px 6px;min-height:90px}
+.table-seat.vote-seat:hover{transform:translate(-50%,-50%) scale(1.09);filter:brightness(1.2)}
+.table-seat.vote-seat:focus-visible{outline:2px solid #ffe4a0;outline-offset:3px}
+.seat-prompt{font-size:8px;letter-spacing:.14em;color:#e8c77f}
+.table-caption{margin:10px 0 0!important;color:#9e9688!important;font-size:11px!important;letter-spacing:.08em}
+@media(max-width:520px){.roundtable-wrap{padding:14px 5px 10px;margin:18px -8px}.roundtable{width:100%;aspect-ratio:1.12}.table-seat{width:58px;min-height:68px}.table-seat img,.seat-placeholder{width:42px;height:42px}.table-seat.is-out:after{width:42px;height:42px}.seat-name{font-size:9px}.table-center{width:34%;height:38%}}
